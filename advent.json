@@ -95,9 +95,5 @@
     {
         "day": 24,
         "restriction": "Only equipment, food and potions looted during the previous 23 challenges"
-    },
-    {
-        "day": 25,
-        "restriction": "One invent boss marathon. As many unique bosses as possible with one invent, no banking allowed. Can use ground loot. "
     }
 ]
