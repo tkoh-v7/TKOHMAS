@@ -1,0 +1,99 @@
+
+[
+    {
+        "day": 1,
+        "restriction": "No weapon"
+    },
+    {
+        "day": 2,
+        "restriction": "No armour"
+    },
+    {
+        "day": 3,
+        "restriction": "Bronze equipment only"
+    },
+    {
+        "day": 4,
+        "restriction": "No protection prayers"
+    },
+    {
+        "day": 5,
+        "restriction": "No food"
+    },
+    {
+        "day": 6,
+        "restriction": "No potions"
+    },
+    {
+        "day": 7,
+        "restriction": "100K equipment budget"
+    },
+    {
+        "day": 8,
+        "restriction": "No jewellery"
+    },
+    {
+        "day": 9,
+        "restriction": "No special attacks"
+    },
+    {
+        "day": 10,
+        "restriction": "No offensive prayers"
+    },
+    {
+        "day": 11,
+        "restriction": "Iron equipment only"
+    },
+    {
+        "day": 12,
+        "restriction": "No running"
+    },
+    {
+        "day": 13,
+        "restriction": "Three equipped items only"
+    },
+    {
+        "day": 14,
+        "restriction": "No offhand"
+    },
+    {
+        "day": 15,
+        "restriction": "No stat boosts"
+    },
+    {
+        "day": 16,
+        "restriction": "2005 equipment only"
+    },
+    {
+        "day": 17,
+        "restriction": "Five pieces of food only"
+    },
+    {
+        "day": 18,
+        "restriction": "Steel equipment only"
+    },
+    {
+        "day": 19,
+        "restriction": "No prayer restoration"
+    },
+    {
+        "day": 20,
+        "restriction": "500K equipment budget"
+    },
+    {
+        "day": 21,
+        "restriction": "No gear switching"
+    },
+    {
+        "day": 22,
+        "restriction": "No cape or gloves"
+    },
+    {
+        "day": 23,
+        "restriction": "One piece of food only"
+    },
+    {
+        "day": 24,
+        "restriction": "No armour and no protection prayers"
+    }
+]
