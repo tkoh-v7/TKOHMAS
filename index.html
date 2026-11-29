@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tkoh V7 | 25 Days of PvM Chaos</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <p>TKOH V7 PRESENTS</p>
+        <h1>25 Days of PvM Chaos</h1>
+        <div>24 restrictions. 24 bosses. One attempt.</div>
+    </header>
+
+    <main>
+
+        <p id="error" role="alert"></p>
+
+        <section class="stats">
+
+            <div class="stat">
+                <span>Current Day</span>
+                <strong id="day">1 / 24</strong>
+            </div>
+
+            <div class="stat">
+                <span>Victories</span>
+                <strong id="wins">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Failures</span>
+                <strong id="losses">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Forfeit Jar</span>
+                <strong id="jar">0 GP</strong>
+            </div>
+
+        </section>
+
+        <div class="layout">
+
+            <section class="panel">
+
+                <h2>The Advent Calendar</h2>
+
+                <div id="calendar" class="calendar"></div>
+
+                <div class="challenge">
+                    <p>Today's Restriction</p>
+                    <h3 id="restriction">Open today's door</h3>
+                </div>
+
+            </section>
+
+            <section class="panel">
+
+                <h2>The Boss Wheel</h2>
+
+                <div class="wheel-container">
+
+                    <div class="pointer"></div>
+
+                    <canvas id="wheel" width="700" height="700">
+                        Boss selection wheel
+                    </canvas>
+
+                </div>
+
+                <button id="spin" class="wide" disabled>
+                    SPIN THE BOSS WHEEL
+                </button>
+
+                <div class="challenge">
+
+                    <p>Today's Boss</p>
+                    <h3 id="boss">Awaiting spin...</h3>
+
+                    <div class="actions">
+
+                        <button id="win" disabled>
+                            SUCCESS
+                        </button>
+
+                        <button id="lose" class="failure" disabled>
+                            FAILED
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <section class="panel history">
+
+            <h2>The Christmas War Journal</h2>
+
+            <div id="history"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>One attempt. No second chances.</p>
+
+        <button id="reset" disabled>
+            Reset All Progress
+        </button>
+
+    </footer>
+
+</body>
+</html>
