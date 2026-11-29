@@ -2,98 +2,98 @@
 [
     {
         "day": 1,
-        "restriction": "No weapon"
-    },
-    {
-        "day": 2,
-        "restriction": "No armour"
-    },
-    {
-        "day": 3,
-        "restriction": "Bronze equipment only"
-    },
-    {
-        "day": 4,
-        "restriction": "No protection prayers"
-    },
-    {
-        "day": 5,
-        "restriction": "No food"
-    },
-    {
-        "day": 6,
-        "restriction": "No potions"
-    },
-    {
-        "day": 7,
-        "restriction": "100K equipment budget"
-    },
-    {
-        "day": 8,
-        "restriction": "No jewellery"
-    },
-    {
-        "day": 9,
         "restriction": "No special attacks"
     },
     {
-        "day": 10,
-        "restriction": "No offensive prayers"
+        "day": 2,
+        "restriction": "Cooked chicken is your only permitted food"
     },
     {
-        "day": 11,
-        "restriction": "Iron equipment only"
-    },
-    {
-        "day": 12,
-        "restriction": "No running"
-    },
-    {
-        "day": 13,
-        "restriction": "Three equipped items only"
-    },
-    {
-        "day": 14,
-        "restriction": "No offhand"
-    },
-    {
-        "day": 15,
-        "restriction": "No stat boosts"
-    },
-    {
-        "day": 16,
+        "day": 3,
         "restriction": "2005 equipment only"
     },
     {
+        "day": 4,
+        "restriction": "No running"
+    },
+    {
+        "day": 5,
+        "restriction": "500K GP equipment budget"
+    },
+    {
+        "day": 6,
+        "restriction": "No prayers of any kind"
+    },
+    {
+        "day": 7,
+        "restriction": "Maximum 14 occupied inventory slots at the start"
+    },
+    {
+        "day": 8,
+        "restriction": "Santa hat and Christmas-themed outfit"
+    },
+    {
+        "day": 9,
+        "restriction": "No offensive stat-boosting potions or prayers"
+    },
+    {
+        "day": 10,
+        "restriction": "Start with 25 HP or less"
+    },
+    {
+        "day": 11,
+        "restriction": "No avoidable damage"
+    },
+    {
+        "day": 12,
+        "restriction": "250K GP equipment budget"
+    },
+    {
+        "day": 13,
+        "restriction": "Maximum 13 doses of potions"
+    },
+    {
+        "day": 14,
+        "restriction": "Salamander weapons only"
+    },
+    {
+        "day": 15,
+        "restriction": "Only one dose of a prayer-restoring potion"
+    },
+    {
+        "day": 16,
+        "restriction": "F2P equipment, ammunition and combat spells only"
+    },
+    {
         "day": 17,
-        "restriction": "Five pieces of food only"
+        "restriction": "Maximum five pieces of food"
     },
     {
         "day": 18,
-        "restriction": "Steel equipment only"
+        "restriction": "Maximum three equipped items at any time"
     },
     {
         "day": 19,
-        "restriction": "No prayer restoration"
+        "restriction": "100K GP equipment budget"
     },
     {
         "day": 20,
-        "restriction": "500K equipment budget"
+        "restriction": "Boss-specific kill time limit"
     },
     {
         "day": 21,
-        "restriction": "No gear switching"
+        "restriction": "Weapons, ammunition and shields only"
     },
     {
         "day": 22,
-        "restriction": "No cape or gloves"
+        "restriction": "No healing during combat"
     },
     {
         "day": 23,
-        "restriction": "One piece of food only"
+        "restriction": "Start with zero prayer points. No restoration"
     },
     {
         "day": 24,
-        "restriction": "No armour and no protection prayers"
+        "restriction": "Only equipment, food and potions looted during the previous 23 challenges"
     }
 ]
